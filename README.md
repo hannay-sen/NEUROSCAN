@@ -2,8 +2,6 @@
 
 **A multi-agent AI system for brain tumor detection from MRI scans.**
 
-Gideon Apatewen Agbanga · Kumar Chapagain · Sanjaya Basnet · Sudeep Sharma · Thel Theint Theint Sen
-
 > Research prototype for decision support only. Not a medical device and not for clinical
 > diagnosis. Every output must be confirmed by a qualified radiologist.
 
